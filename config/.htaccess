@@ -1,0 +1,2 @@
+# Blokir akses langsung ke seluruh file di folder config/
+Require all denied

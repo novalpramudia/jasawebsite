@@ -1,0 +1,22 @@
+# =============================================================
+# .htaccess - Root JasaWeb
+# =============================================================
+
+# Nonaktifkan directory listing
+Options -Indexes
+
+# Sembunyikan file .env / .git jika ada
+<FilesMatch "^\.(env|git)">
+    Require all denied
+</FilesMatch>
+
+# Redirect halaman 404 custom
+ErrorDocument 404 /jasaweb/404.php
+
+# Header keamanan dasar
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

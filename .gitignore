@@ -1,0 +1,24 @@
+# Dependency Composer (di-generate ulang lewat `composer install`)
+/vendor/
+
+# Konfigurasi berisi kredensial asli — JANGAN commit ke Git.
+# Yang di-commit hanya versi *.example.php sebagai template.
+/config/database.php
+/config/mail.php
+/config/google_oauth.php
+/config/secrets.php
+
+# File yang diupload pengguna (privasi) & log error
+/uploads/orders/*
+!/uploads/orders/.gitkeep
+/storage/*.log
+!/storage/.gitkeep
+
+# File environment/OS
+.env
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
